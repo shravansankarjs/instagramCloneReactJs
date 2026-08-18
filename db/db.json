@@ -1,0 +1,112 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "username": "frontend_dev",
+        "userAvatar": "https://i.pravatar.cc/150?u=1"
+      },
+      "location": "San Francisco, CA",
+      "imageUrl": "https://picsum.photos/seed/post1/600/600",
+      "caption": "Working on some new React components today. Building the UI step by step. Working on some new React components today. Building the UI step by step. Working on some new React components today. Building the UI step by step.",
+      "likes": 342,
+      "comments": [
+        {
+          "id": "c1_1",
+          "username": "react_ninja",
+          "comment": "Looks really clean!"
+        },
+        {
+          "id": "c1_2",
+          "username": "ui_designer",
+          "comment": "Love the minimalist approach."
+        }
+      ],
+      "timestamp": "2026-08-08T09:30:00Z"
+    },
+    {
+      "id": "2",
+      "user": {
+        "username": "java_architect",
+        "userAvatar": "https://i.pravatar.cc/150?u=2"
+      },
+      "location": "Bengaluru, India",
+      "imageUrl": "https://picsum.photos/seed/post2/600/600",
+      "caption": "Spring Boot microservices architecture planning session.",
+      "likes": 512,
+      "comments": [
+        {
+          "id": "c2_1",
+          "username": "backend_pro",
+          "comment": "Are you using Eureka for service discovery?"
+        }
+      ],
+      "timestamp": "2026-08-08T08:15:00Z"
+    }
+  ],
+  "profile": {
+    "id": 1,
+    "username": "weekend_vibe",
+    "userAvatar": "https://i.pravatar.cc/150?u=25"
+  },
+  "suggestions": [
+    {
+      "id": "102",
+      "username": "weekend_vibes",
+      "userAvatar": "https://i.pravatar.cc/150?u=25"
+    },
+    {
+      "id": "201",
+      "username": "daily_grind",
+      "userAvatar": "https://i.pravatar.cc/150?u=24"
+    },
+    {
+      "id": "305",
+      "username": "cloud_native",
+      "userAvatar": "https://i.pravatar.cc/150?u=22"
+    }
+  ],
+  "stories": [
+    {
+      "id": "1",
+      "user": {
+        "username": "frontend_dev",
+        "userAvatar": "https://i.pravatar.cc/150?u=1"
+      },
+      "imageUrl": "https://picsum.photos/seed/post1/600/600"
+    },
+    {
+      "id": "2",
+      "user": {
+        "username": "java_architect",
+        "userAvatar": "https://i.pravatar.cc/150?u=2"
+      },
+      "imageUrl": "https://picsum.photos/seed/post2/600/600"
+    },
+    {
+      "id": "3",
+      "user": {
+        "username": "art_daily",
+        "userAvatar": "https://i.pravatar.cc/150?u=23"
+      },
+      "imageUrl": "https://picsum.photos/seed/post23/600/600"
+    }
+  ],
+  "followers": [
+    {
+      "id": "1",
+      "username": "art_daily",
+      "userAvatar": "https://i.pravatar.cc/150?u=23"
+    },
+    {
+      "id": "2",
+      "username": "tech_guru99",
+      "userAvatar": "https://i.pravatar.cc/150?u=45"
+    },
+    {
+      "id": "WEPkZlAW6-0",
+      "username": "daily_grind"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

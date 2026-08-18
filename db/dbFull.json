@@ -1,0 +1,543 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "username": "frontend_dev",
+        "userAvatar": "https://i.pravatar.cc/150?u=1"
+      },
+      "location": "San Francisco, CA",
+      "imageUrl": "https://picsum.photos/seed/post1/600/600",
+      "caption": "Working on some new React components today. Building the UI step by step.",
+      "likes": 342,
+      "comments": [
+        {
+          "id": "c1_1",
+          "username": "react_ninja",
+          "comment": "Looks really clean!"
+        },
+        {
+          "id": "c1_2",
+          "username": "ui_designer",
+          "comment": "Love the minimalist approach."
+        }
+      ],
+      "timestamp": "2026-08-08T09:30:00Z"
+    },
+    {
+      "id": "2",
+      "user": {
+        "username": "java_architect",
+        "userAvatar": "https://i.pravatar.cc/150?u=2"
+      },
+      "location": "Bengaluru, India",
+      "imageUrl": "https://picsum.photos/seed/post2/600/600",
+      "caption": "Spring Boot microservices architecture planning session.",
+      "likes": 512,
+      "comments": [
+        {
+          "id": "c2_1",
+          "username": "backend_pro",
+          "comment": "Are you using Eureka for service discovery?"
+        }
+      ],
+      "timestamp": "2026-08-08T08:15:00Z"
+    }
+    ,
+    {
+      "id": "3",
+      "user": {
+        "username": "travel_diaries",
+        "userAvatar": "https://i.pravatar.cc/150?u=3"
+      },
+      "location": "Kyoto, Japan",
+      "imageUrl": "https://picsum.photos/seed/post3/600/600",
+      "caption": "Exploring the ancient temples.",
+      "likes": 1205,
+      "comments": [
+        {
+          "id": "c3_1",
+          "username": "wanderlust_soul",
+          "comment": "Adding this to my bucket list!"
+        },
+        {
+          "id": "c3_2",
+          "username": "photo_geek",
+          "comment": "Great composition."
+        },
+        {
+          "id": "c3_3",
+          "username": "nomad_life",
+          "comment": "Stunning view."
+        }
+      ],
+      "timestamp": "2026-08-07T14:20:00Z"
+    },
+    {
+      "id": "4",
+      "user": {
+        "username": "coffee_lover",
+        "userAvatar": "https://i.pravatar.cc/150?u=4"
+      },
+      "location": "Seattle, WA",
+      "imageUrl": "https://picsum.photos/seed/post4/600/600",
+      "caption": "Morning fuel before diving into data structures and algorithms.",
+      "likes": 230,
+      "comments": [
+        {
+          "id": "c4_1",
+          "username": "code_junkie",
+          "comment": "Good luck with the grind!"
+        }
+      ],
+      "timestamp": "2026-08-08T07:00:00Z"
+    },
+    {
+      "id": "5",
+      "user": {
+        "username": "plant_parent",
+        "userAvatar": "https://i.pravatar.cc/150?u=5"
+      },
+      "location": "Home Garden",
+      "imageUrl": "https://picsum.photos/seed/post5/600/600",
+      "caption": "Just planted some methi seeds in mud pots. Hoping they sprout soon!",
+      "likes": 185,
+      "comments": [
+        {
+          "id": "c5_1",
+          "username": "green_thumb",
+          "comment": "Make sure they get plenty of sunlight!"
+        },
+        {
+          "id": "c5_2",
+          "username": "herb_grower",
+          "comment": "Methi grows so fast, you will see sprouts in days."
+        }
+      ],
+      "timestamp": "2026-08-06T16:45:00Z"
+    },
+    {
+      "id": "6",
+      "user": {
+        "username": "tech_setup",
+        "userAvatar": "https://i.pravatar.cc/150?u=6"
+      },
+      "location": null,
+      "imageUrl": "https://picsum.photos/seed/post6/600/600",
+      "caption": "Clean desk, clear mind. Ready for the code assessment.",
+      "likes": 890,
+      "comments": [
+        {
+          "id": "c6_1",
+          "username": "setup_wars",
+          "comment": "What monitor is that?"
+        }
+      ],
+      "timestamp": "2026-08-07T10:10:00Z"
+    },
+    {
+      "id": "7",
+      "user": {
+        "username": "foodie_eats",
+        "userAvatar": "https://i.pravatar.cc/150?u=7"
+      },
+      "location": "Chennai, India",
+      "imageUrl": "https://picsum.photos/seed/post7/600/600",
+      "caption": "Authentic South Indian thali for lunch.",
+      "likes": 645,
+      "comments": [
+        {
+          "id": "c7_1",
+          "username": "spicy_bites",
+          "comment": "Looks delicious! Which restaurant?"
+        },
+        {
+          "id": "c7_2",
+          "username": "traveling_foodie",
+          "comment": "Nothing beats a good thali."
+        }
+      ],
+      "timestamp": "2026-08-05T12:30:00Z"
+    },
+    {
+      "id": "8",
+      "user": {
+        "username": "code_daily",
+        "userAvatar": "https://i.pravatar.cc/150?u=8"
+      },
+      "location": null,
+      "imageUrl": "https://picsum.photos/seed/post8/600/600",
+      "caption": "Solved the 'Linked List Cycle' problem today. Consistency is key.",
+      "likes": 420,
+      "comments": [
+        {
+          "id": "c8_1",
+          "username": "algo_expert",
+          "comment": "Did you use Floyd's tortoise and hare?"
+        }
+      ],
+      "timestamp": "2026-08-08T11:00:00Z"
+    },
+    {
+      "id": "9",
+      "user": {
+        "username": "street_photography",
+        "userAvatar": "https://i.pravatar.cc/150?u=9"
+      },
+      "location": "New York, NY",
+      "imageUrl": "https://picsum.photos/seed/post9/600/600",
+      "caption": "Rush hour in the city.",
+      "likes": 1024,
+      "comments": [
+        {
+          "id": "c9_1",
+          "username": "city_vibes",
+          "comment": "Captures the energy perfectly."
+        }
+      ],
+      "timestamp": "2026-08-04T17:50:00Z"
+    },
+    {
+      "id": "10",
+      "user": {
+        "username": "fitness_journey",
+        "userAvatar": "https://i.pravatar.cc/150?u=10"
+      },
+      "location": "Gym",
+      "imageUrl": "https://picsum.photos/seed/post10/600/600",
+      "caption": "Pushing limits. Day 45 of the training program.",
+      "likes": 550,
+      "comments": [
+        {
+          "id": "c10_1",
+          "username": "gym_bro",
+          "comment": "Keep up the good work!"
+        }
+      ],
+      "timestamp": "2026-08-08T06:30:00Z"
+    },
+    {
+      "id": "11",
+      "user": {
+        "username": "book_club",
+        "userAvatar": "https://i.pravatar.cc/150?u=11"
+      },
+      "location": "Local Library",
+      "imageUrl": "https://picsum.photos/seed/post11/600/600",
+      "caption": "Reading up on System Design concepts.",
+      "likes": 310,
+      "comments": [
+        {
+          "id": "c11_1",
+          "username": "reader_steve",
+          "comment": "Designing Data-Intensive Applications?"
+        }
+      ],
+      "timestamp": "2026-08-03T15:00:00Z"
+    },
+    {
+      "id": "12",
+      "user": {
+        "username": "design_inspo",
+        "userAvatar": "https://i.pravatar.cc/150?u=12"
+      },
+      "location": null,
+      "imageUrl": "https://picsum.photos/seed/post12/600/600",
+      "caption": "Minimalist UI concepts for the new dashboard.",
+      "likes": 876,
+      "comments": [
+        {
+          "id": "c12_1",
+          "username": "ux_guru",
+          "comment": "The spacing is spot on."
+        }
+      ],
+      "timestamp": "2026-08-07T09:00:00Z"
+    },
+    {
+      "id": "13",
+      "user": {
+        "username": "nature_walks",
+        "userAvatar": "https://i.pravatar.cc/150?u=13"
+      },
+      "location": "National Park",
+      "imageUrl": "https://picsum.photos/seed/post13/600/600",
+      "caption": "Taking a break from screens to enjoy the outdoors.",
+      "likes": 920,
+      "comments": [
+        {
+          "id": "c13_1",
+          "username": "hiker_dude",
+          "comment": "Much needed!"
+        }
+      ],
+      "timestamp": "2026-08-02T10:45:00Z"
+    },
+    {
+      "id": "14",
+      "user": {
+        "username": "ai_enthusiast",
+        "userAvatar": "https://i.pravatar.cc/150?u=14"
+      },
+      "location": null,
+      "imageUrl": "https://picsum.photos/seed/post14/600/600",
+      "caption": "Testing new AI tools for automating development workflows.",
+      "likes": 640,
+      "comments": [
+        {
+          "id": "c14_1",
+          "username": "tech_innovator",
+          "comment": "Which tool is this?"
+        },
+        {
+          "id": "c14_2",
+          "username": "devops_guy",
+          "comment": "Does it integrate with GitHub Actions?"
+        }
+      ],
+      "timestamp": "2026-08-08T10:30:00Z"
+    },
+    {
+      "id": "15",
+      "user": {
+        "username": "pet_antics",
+        "userAvatar": "https://i.pravatar.cc/150?u=15"
+      },
+      "location": "Living Room",
+      "imageUrl": "https://picsum.photos/seed/post15/600/600",
+      "caption": "Someone decided the keyboard is a bed.",
+      "likes": 1500,
+      "comments": [
+        {
+          "id": "c15_1",
+          "username": "cat_lover",
+          "comment": "Classic cat behavior!"
+        }
+      ],
+      "timestamp": "2026-08-06T20:15:00Z"
+    },
+    {
+      "id": "16",
+      "user": {
+        "username": "startup_life",
+        "userAvatar": "https://i.pravatar.cc/150?u=16"
+      },
+      "location": "Co-working Space",
+      "imageUrl": "https://picsum.photos/seed/post16/600/600",
+      "caption": "Late night brainstorming session.",
+      "likes": 430,
+      "comments": [
+        {
+          "id": "c16_1",
+          "username": "founder_story",
+          "comment": "The grind never stops."
+        }
+      ],
+      "timestamp": "2026-08-05T23:00:00Z"
+    },
+    {
+      "id": "17",
+      "user": {
+        "username": "music_producer",
+        "userAvatar": "https://i.pravatar.cc/150?u=17"
+      },
+      "location": "Studio",
+      "imageUrl": "https://picsum.photos/seed/post17/600/600",
+      "caption": "Mixing the final track for the new album.",
+      "likes": 780,
+      "comments": [
+        {
+          "id": "c17_1",
+          "username": "beat_maker",
+          "comment": "Can't wait to hear it."
+        }
+      ],
+      "timestamp": "2026-08-04T14:20:00Z"
+    },
+    {
+      "id": "18",
+      "user": {
+        "username": "vintage_cars",
+        "userAvatar": "https://i.pravatar.cc/150?u=18"
+      },
+      "location": "Auto Show",
+      "imageUrl": "https://picsum.photos/seed/post18/600/600",
+      "caption": "Classic engineering on display today.",
+      "likes": 1100,
+      "comments": [
+        {
+          "id": "c18_1",
+          "username": "motor_head",
+          "comment": "Beautiful restoration."
+        }
+      ],
+      "timestamp": "2026-08-01T11:10:00Z"
+    },
+    {
+      "id": "19",
+      "user": {
+        "username": "baking_fun",
+        "userAvatar": "https://i.pravatar.cc/150?u=19"
+      },
+      "location": "Kitchen",
+      "imageUrl": "https://picsum.photos/seed/post19/600/600",
+      "caption": "First attempt at sourdough bread.",
+      "likes": 560,
+      "comments": [
+        {
+          "id": "c19_1",
+          "username": "bread_baker",
+          "comment": "Great oven spring!"
+        },
+        {
+          "id": "c19_2",
+          "username": "food_critic",
+          "comment": "Send me a slice."
+        }
+      ],
+      "timestamp": "2026-08-07T16:00:00Z"
+    },
+    {
+      "id": "20",
+      "user": {
+        "username": "react_community",
+        "userAvatar": "https://i.pravatar.cc/150?u=20"
+      },
+      "location": "Online Meetup",
+      "imageUrl": "https://picsum.photos/seed/post20/600/600",
+      "caption": "Discussing the latest updates in React rendering and state management.",
+      "likes": 890,
+      "comments": [
+        {
+          "id": "c20_1",
+          "username": "js_dev",
+          "comment": "Is there a recording available?"
+        }
+      ],
+      "timestamp": "2026-08-08T09:00:00Z"
+    },
+    {
+      "id": "21",
+      "user": {
+        "username": "urban_gardening",
+        "userAvatar": "https://i.pravatar.cc/150?u=21"
+      },
+      "location": "Balcony",
+      "imageUrl": "https://picsum.photos/seed/post21/600/600",
+      "caption": "Tomatoes are finally coming in.",
+      "likes": 340,
+      "comments": [
+        {
+          "id": "c21_1",
+          "username": "balcony_farmer",
+          "comment": "Looking healthy."
+        }
+      ],
+      "timestamp": "2026-08-03T08:45:00Z"
+    },
+    {
+      "id": "22",
+      "user": {
+        "username": "cloud_native",
+        "userAvatar": "https://i.pravatar.cc/150?u=22"
+      },
+      "location": null,
+      "imageUrl": "https://picsum.photos/seed/post22/600/600",
+      "caption": "Deploying the latest build to AWS.",
+      "likes": 415,
+      "comments": [
+        {
+          "id": "c22_1",
+          "username": "aws_certified",
+          "comment": "Hope the CI/CD pipeline held up."
+        }
+      ],
+      "timestamp": "2026-08-06T13:30:00Z"
+    },
+    {
+      "id": "23",
+      "user": {
+        "username": "art_daily",
+        "userAvatar": "https://i.pravatar.cc/150?u=23"
+      },
+      "location": "Studio",
+      "imageUrl": "https://picsum.photos/seed/post23/600/600",
+      "caption": "WIP: Acrylic on canvas.",
+      "likes": 750,
+      "comments": [
+        {
+          "id": "c23_1",
+          "username": "art_critic",
+          "comment": "Love the color palette."
+        }
+      ],
+      "timestamp": "2026-08-05T15:15:00Z"
+    },
+    {
+      "id": "24",
+      "user": {
+        "username": "daily_grind",
+        "userAvatar": "https://i.pravatar.cc/150?u=24"
+      },
+      "location": null,
+      "imageUrl": "https://picsum.photos/seed/post24/600/600",
+      "caption": "Focusing on interview prep. Practicing core Java logic today.",
+      "likes": 610,
+      "comments": [
+        {
+          "id": "c24_1",
+          "username": "tech_interviewer",
+          "comment": "Make sure to review HashMaps!"
+        },
+        {
+          "id": "c24_2",
+          "username": "job_seeker",
+          "comment": "We got this."
+        }
+      ],
+      "timestamp": "2026-08-08T08:00:00Z"
+    },
+    {
+      "id": "25",
+      "user": {
+        "username": "weekend_vibes",
+        "userAvatar": "https://i.pravatar.cc/150?u=25"
+      },
+      "location": "Beach",
+      "imageUrl": "https://picsum.photos/seed/post25/600/600",
+      "caption": "Taking a mandatory day off to recharge.",
+      "likes": 1340,
+      "comments": [
+        {
+          "id": "c25_1",
+          "username": "chill_dude",
+          "comment": "Enjoy the waves."
+        }
+      ],
+      "timestamp": "2026-07-26T17:00:00Z"
+    }
+  ],
+  "profile" : {
+    "id": 1,
+    "username": "weekend_vibes",
+    "userAvatar": "https://i.pravatar.cc/150?u=25"
+  },
+  "suggestions": [
+    {
+    "id": 1,
+    "username": "weekend_vibes",
+    "userAvatar": "https://i.pravatar.cc/150?u=25"
+    },
+    {
+      "id": 2,
+      "username": "daily_grind",
+      "userAvatar": "https://i.pravatar.cc/150?u=24"
+    },
+    {
+      "id": 3,
+      "username": "cloud_native",
+      "userAvatar": "https://i.pravatar.cc/150?u=22"
+    }
+  ]
+}
+
